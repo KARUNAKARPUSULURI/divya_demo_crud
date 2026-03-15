@@ -1,0 +1,254 @@
+[
+    {
+        "id": 1,
+        "firstName": "Emma",
+        "lastName": "Johnson",
+        "age": 16,
+        "grade": 11,
+        "gpa": 3.8,
+        "subjects": [
+            "Mathematics",
+            "Physics",
+            "English",
+            "History"
+        ],
+        "email": "emma.johnson@school.edu",
+        "address": {
+            "street": "123 Oak Street",
+            "city": "Springfield",
+            "state": "IL",
+            "zipCode": "62701"
+        }
+    },
+    {
+        "id": 2,
+        "firstName": "stewart",
+        "lastName": "Williams",
+        "age": 15,
+        "grade": 10,
+        "gpa": 3.5,
+        "subjects": [
+            "Biology",
+            "Chemistry",
+            "English",
+            "Art"
+        ],
+        "email": "james.williams@school.edu",
+        "address": {
+            "street": "456 Maple Avenue",
+            "city": "Riverside",
+            "state": "CA",
+            "zipCode": "92501"
+        }
+    },
+    {
+        "id": 3,
+        "firstName": "Sophia",
+        "lastName": "Brown",
+        "age": 17,
+        "grade": 12,
+        "gpa": 4,
+        "subjects": [
+            "Calculus",
+            "Physics",
+            "Computer Science",
+            "Literature"
+        ],
+        "email": "sophia.brown@school.edu",
+        "address": {
+            "street": "789 Pine Road",
+            "city": "Austin",
+            "state": "TX",
+            "zipCode": "78701"
+        }
+    },
+    {
+        "id": 4,
+        "firstName": "Michael",
+        "lastName": "Garcia",
+        "age": 14,
+        "grade": 9,
+        "gpa": 3.2,
+        "subjects": [
+            "Algebra",
+            "Earth Science",
+            "Spanish",
+            "Gym"
+        ],
+        "email": "michael.garcia@school.edu",
+        "address": {
+            "street": "321 Cedar Lane",
+            "city": "Miami",
+            "state": "FL",
+            "zipCode": "33101"
+        }
+    },
+    {
+        "id": 5,
+        "firstName": "Divya",
+        "lastName": "Miller",
+        "age": 16,
+        "grade": 11,
+        "gpa": 3.9,
+        "subjects": [
+            "Chemistry",
+            "Pre-Calculus",
+            "French",
+            "History"
+        ],
+        "email": "olivia.miller@school.edu",
+        "address": {
+            "street": "654 Birch Court",
+            "city": "Denver",
+            "state": "CO",
+            "zipCode": "80201"
+        }
+    },
+    {
+        "id": 6,
+        "firstName": "Ethan",
+        "lastName": "Davis",
+        "age": 15,
+        "grade": 10,
+        "gpa": 3.4,
+        "subjects": [
+            "Geometry",
+            "Biology",
+            "World History",
+            "Music"
+        ],
+        "email": "ethan.davis@school.edu",
+        "address": {
+            "street": "987 Spruce Drive",
+            "city": "Seattle",
+            "state": "WA",
+            "zipCode": "98101"
+        }
+    },
+    {
+        "id": 7,
+        "firstName": "Isabella",
+        "lastName": "Rodriguez",
+        "age": 17,
+        "grade": 12,
+        "gpa": 3.7,
+        "subjects": [
+            "AP Biology",
+            "AP Calculus",
+            "Economics",
+            "Psychology"
+        ],
+        "email": "isabella.rodriguez@school.edu",
+        "address": {
+            "street": "147 Elm Street",
+            "city": "Boston",
+            "state": "MA",
+            "zipCode": "02101"
+        }
+    },
+    {
+        "id": 8,
+        "firstName": "Alexander",
+        "lastName": "Martinez",
+        "age": 14,
+        "grade": 9,
+        "gpa": 3.6,
+        "subjects": [
+            "Algebra",
+            "Physical Science",
+            "Geography",
+            "Art"
+        ],
+        "email": "alexander.martinez@school.edu",
+        "address": {
+            "street": "258 Willow Way",
+            "city": "Phoenix",
+            "state": "AZ",
+            "zipCode": "85001"
+        }
+    },
+    {
+        "id": 9,
+        "firstName": "Mia",
+        "lastName": "Hernandez",
+        "age": 16,
+        "grade": 11,
+        "gpa": 3.3,
+        "subjects": [
+            "Trigonometry",
+            "Chemistry",
+            "US History",
+            "Drama"
+        ],
+        "email": "mia.hernandez@school.edu",
+        "address": {
+            "street": "369 Aspen Avenue",
+            "city": "Portland",
+            "state": "OR",
+            "zipCode": "97201"
+        }
+    },
+    {
+        "id": 11,
+        "firstName": "stewart richmann",
+        "lastName": "Johnson",
+        "age": 16,
+        "grade": 11,
+        "gpa": 3.8,
+        "subjects": [
+            "Mathematics",
+            "Physics",
+            "English",
+            "History"
+        ],
+        "email": "emma.johnson@school.edu",
+        "address": {
+            "street": "123 Oak Street",
+            "city": "Springfield",
+            "state": "IL",
+            "zipCode": "62701"
+        }
+    },
+    {
+        "id": 12,
+        "firstName": "hello",
+        "lastName": "Johnson",
+        "age": 16,
+        "grade": 11,
+        "gpa": 3.8,
+        "subjects": [
+            "Mathematics",
+            "Physics",
+            "English",
+            "History"
+        ],
+        "email": "emma.johnson@school.edu",
+        "address": {
+            "street": "123 Oak Street",
+            "city": "Springfield",
+            "state": "IL",
+            "zipCode": "62701"
+        }
+    },
+    {
+        "id": 13,
+        "firstName": "hello",
+        "lastName": "Johnson",
+        "age": 16,
+        "grade": 11,
+        "gpa": 3.8,
+        "subjects": [
+            "Mathematics",
+            "Physics",
+            "English",
+            "History"
+        ],
+        "email": "emma.johnson@school.edu",
+        "address": {
+            "street": "123 Oak Street",
+            "city": "Springfield",
+            "state": "IL",
+            "zipCode": "62701"
+        }
+    }
+]
